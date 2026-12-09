@@ -1,15 +1,15 @@
 # Anisa-HQ
 
-Anisa-HQ is the central repository for the Anisa agent orchestration system. It provides a structured environment for managing agent workflows, automation tasks, and visual monitoring dashboards.
+Anisa-HQ is the central repository for the Anisa agent orchestration system. It provides a structured environment for managing agent workflows and operational monitoring.
 
 ## Project Overview
 
-The repository integrates a Node.js-based automation backend located in the `bot` directory with a set of browser-based visualization interfaces for monitoring agent operational status.
+The repository integrates a Node.js-based automation backend with browser-based visualization interfaces. It serves as the primary hub for deploying and monitoring agent-driven tasks.
 
 ## Features
 
-* **Agent Dashboard**: A primary browser-based interface (`Офис агентов.html`) for monitoring agent environments.
-* **Automation Backend**: A modular Node.js service (`Anisa-HQ/bot`) for executing and orchestrating agent tasks.
+* **Agent Dashboard**: A browser-based interface (`Офис агентов.html`) for monitoring agent environments and operational status.
+* **Automation Backend**: A modular Node.js service (`Anisa-HQ/bot`) for executing and orchestrating agent workflows.
 * **Operational Protocols**: Centralized documentation detailing agent workflows and standards in `Офис агентов.md`.
 * **Interface Archive**: Historical UI prototypes and legacy visualizations stored in `Anisa-HQ/archive`.
 
@@ -42,11 +42,11 @@ The repository integrates a Node.js-based automation backend located in the `bot
 
 ## Running & Development
 
-* **Backend Service**: Start the automation bot from the `Anisa-HQ/bot` directory:
+* **Backend Service**: Execute the automation bot from the `Anisa-HQ/bot` directory:
   ```bash
   npm start
   ```
-* **Dashboard**: Open `Офис агентов.html` in any modern web browser to view the agent status visualization.
+* **Dashboard**: Open `Офис агентов.html` in a modern web browser to view the agent status visualization.
 
 ## Project Structure
 
