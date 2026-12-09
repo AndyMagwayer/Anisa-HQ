@@ -1,10 +1,10 @@
 # Anisa-HQ
 
-Anisa-HQ is the central repository for the Anisa agent orchestration system, providing a structured environment for managing agent workflows and monitoring operational status.
+Anisa-HQ is the central repository for the Anisa agent orchestration system. It provides a structured environment for managing agent workflows, monitoring operational status, and executing automated tasks via a Node.js backend.
 
 ## Project Overview
 
-The repository integrates a Node.js-based automation backend with browser-based visualization tools. It serves as the primary hub for deploying and monitoring agent-driven tasks.
+The repository integrates a Node.js-based automation backend with browser-based visualization tools. It serves as the primary hub for deploying and monitoring agent-driven tasks, documentation, and interface prototypes.
 
 ## Features
 
