@@ -1,27 +1,27 @@
 # Anisa-HQ
 
-Anisa-HQ is the central repository for the Anisa agent orchestration system. It provides a structured environment for managing agent workflows and operational monitoring.
+Anisa-HQ is the central repository for the Anisa agent orchestration system, providing a structured environment for managing agent workflows and monitoring operational status.
 
 ## Project Overview
 
-The repository integrates a Node.js-based automation backend with browser-based visualization interfaces. It serves as the primary hub for deploying and monitoring agent-driven tasks.
+The repository integrates a Node.js-based automation backend with browser-based visualization tools. It serves as the primary hub for deploying and monitoring agent-driven tasks.
 
 ## Features
 
-* **Agent Dashboard**: A browser-based interface (`Офис агентов.html`) for monitoring agent environments and operational status.
-* **Automation Backend**: A modular Node.js service (`Anisa-HQ/bot`) for executing and orchestrating agent workflows.
-* **Operational Protocols**: Centralized documentation detailing agent workflows and standards in `Офис агентов.md`.
+* **Agent Dashboard**: A browser-based interface (`Офис агентов.html`) for monitoring agent environments.
+* **Automation Backend**: A Node.js service (`Anisa-HQ/bot`) for executing and orchestrating agent workflows.
+* **Operational Protocols**: Centralized documentation detailing agent workflows in `Офис агентов.md`.
 * **Interface Archive**: Historical UI prototypes and legacy visualizations stored in `Anisa-HQ/archive`.
 
 ## Technology Stack
 
-* **Runtime**: Node.js (v18+)
+* **Runtime**: Node.js (v18+ recommended)
 * **Frontend**: Vanilla HTML5, CSS, and JavaScript
 
 ## Prerequisites
 
 * [Node.js](https://nodejs.org/) (v18 or higher)
-* npm (distributed with Node.js)
+* npm (included with Node.js)
 
 ## Installation & Setup
 
@@ -42,21 +42,21 @@ The repository integrates a Node.js-based automation backend with browser-based 
 
 ## Running & Development
 
-* **Backend Service**: Execute the automation bot from the `Anisa-HQ/bot` directory:
+* **Backend Service**: Run the automation bot from the `Anisa-HQ/bot` directory:
   ```bash
   npm start
   ```
-* **Dashboard**: Open `Офис агентов.html` in a modern web browser to view the agent status visualization.
+* **Dashboard**: Open `Офис агентов.html` in any modern web browser to view the agent status visualization.
 
 ## Project Structure
 
 ```text
 ./
 ├── .github/              # CI/CD maintenance workflows
-├── Anisa-HQ/             # Core application modules
+├── Anisa-HQ/
 │   ├── archive/          # UI prototypes and legacy files
 │   ├── bot/              # Node.js backend logic
-│   └── index.html        # Entry point for internal tools
+│   └── index.html        # Secondary entry point
 ├── assets/               # Project images
 ├── Офис агентов.html     # Primary agent dashboard
 ├── Офис агентов.md       # Operational protocols
