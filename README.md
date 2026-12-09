@@ -1,13 +1,17 @@
 # Anisa-HQ
 
-Anisa-HQ is the central repository for the Anisa agent orchestration system. It integrates a Node.js automation backend with a browser-based visualization suite for agent environment monitoring.
+Anisa-HQ is the central repository for the Anisa agent orchestration system. It provides a structured environment for managing agent workflows, automation tasks, and visual monitoring dashboards.
+
+## Project Overview
+
+The repository integrates a Node.js-based automation backend located in the `bot` directory with a set of browser-based visualization interfaces for monitoring agent operational status.
 
 ## Features
 
-* **Agent Dashboard**: A browser-based interface provided by `Офис агентов.html` for visual monitoring.
-* **Automation Backend**: A Node.js service located in `Anisa-HQ/bot` for task orchestration.
-* **Operational Protocols**: Centralized documentation of agent workflows in `Офис агентов.md`.
-* **Interface Archive**: Historical UI prototypes located in `Anisa-HQ/archive` for architectural reference.
+* **Agent Dashboard**: A primary browser-based interface (`Офис агентов.html`) for monitoring agent environments.
+* **Automation Backend**: A modular Node.js service (`Anisa-HQ/bot`) for executing and orchestrating agent tasks.
+* **Operational Protocols**: Centralized documentation detailing agent workflows and standards in `Офис агентов.md`.
+* **Interface Archive**: Historical UI prototypes and legacy visualizations stored in `Anisa-HQ/archive`.
 
 ## Technology Stack
 
@@ -17,7 +21,7 @@ Anisa-HQ is the central repository for the Anisa agent orchestration system. It 
 ## Prerequisites
 
 * [Node.js](https://nodejs.org/) (v18 or higher)
-* npm
+* npm (distributed with Node.js)
 
 ## Installation & Setup
 
@@ -38,7 +42,7 @@ Anisa-HQ is the central repository for the Anisa agent orchestration system. It 
 
 ## Running & Development
 
-* **Backend Service**: Start the automation bot from the bot directory:
+* **Backend Service**: Start the automation bot from the `Anisa-HQ/bot` directory:
   ```bash
   npm start
   ```
@@ -48,12 +52,12 @@ Anisa-HQ is the central repository for the Anisa agent orchestration system. It 
 
 ```text
 ./
-├── .github/              # CI/CD workflows
+├── .github/              # CI/CD maintenance workflows
 ├── Anisa-HQ/             # Core application modules
-│   ├── archive/          # Legacy UI prototypes
-│   ├── bot/              # Node.js backend service
-│   └── index.html        # Secondary entry point
-├── assets/               # Project images and assets
+│   ├── archive/          # UI prototypes and legacy files
+│   ├── bot/              # Node.js backend logic
+│   └── index.html        # Entry point for internal tools
+├── assets/               # Project images
 ├── Офис агентов.html     # Primary agent dashboard
 ├── Офис агентов.md       # Operational protocols
 └── README.md             # Project documentation
@@ -61,7 +65,7 @@ Anisa-HQ is the central repository for the Anisa agent orchestration system. It 
 
 ## Contribution
 
-Contributions are welcome. Please ensure that modifications follow existing architectural patterns. Submit a Pull Request with a clear description of the proposed changes.
+Contributions are welcome. Please ensure that modifications follow the established architectural patterns and maintain internal consistency. Submit a Pull Request with a clear description of the proposed changes.
 
 ## License
 
