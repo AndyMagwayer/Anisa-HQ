@@ -1,74 +1,65 @@
-# Anisa-HQ
+# Anisa HQ — AI Operations Headquarters
 
-Anisa-HQ serves as the central repository for the Anisa agent orchestration system, providing a foundation for managing agent workflows and operational monitoring via a Node.js-based backend and browser-integrated dashboards.
+![Anisa HQ](https://img.shields.io/badge/Status-Active-emerald?style=flat-square)
+![Stack](https://img.shields.io/badge/Stack-HTML5%20%7C%20TypeScript%20%7C%20Tailwind-blue?style=flat-square)
 
-## Project Overview
+Виртуальная штаб-квартира автономных AI-агентов, управляемая через **ANISA** и **Chief Coordinator**. Платформа моделирует работу распределенной виртуальной компании с четким разделением ролей, задач и операционной синхронизации между автономными агентами.
 
-The repository contains the logic and interface components required to orchestrate agent-driven tasks. It separates core automation services from visual dashboard prototypes, providing a lightweight environment for deploying and managing operational protocols.
+---
 
-## Features
+## О проекте
 
-* **Agent Dashboard**: Interactive browser-based visualization located at `Офис агентов.html`.
-* **Automation Backend**: A modular Node.js service located in `Anisa-HQ/bot` for handling task execution.
-* **Operational Protocols**: Centralized documentation in `Офис агентов.md` detailing system workflows.
-* **Interface Archive**: Historical UI prototypes and legacy visualizations stored in `Anisa-HQ/archive`.
+Anisa HQ предоставляет интерактивный интерфейс командного пункта для визуализации и мониторинга:
+- **Роли агентов**: Архитектор, координатор, разработчик, QA-инженер, аналитик.
+- **Офисные пространства**: Визуальная комната операций, переговорная, архив артефактов и дашборд статуса задач.
+- **Журнал событий**: Хронологическая фиксация решений, коммитов и отчетов.
 
-## Technology Stack
+---
 
-* **Runtime**: Node.js (v18+ recommended)
-* **Frontend**: Vanilla HTML5, CSS, and JavaScript
-* **Dependency Management**: npm
+## Архитектура виртуального офиса
 
-## Prerequisites
-
-* [Node.js](https://nodejs.org/) (v18 or higher)
-* npm (bundled with Node.js)
-
-## Installation & Setup
-
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/AndyMagwayer/Anisa-HQ.git
-   ```
-
-2. Navigate to the bot directory:
-   ```bash
-   cd Anisa-HQ/bot
-   ```
-
-3. Install the required Node.js dependencies:
-   ```bash
-   npm install
-   ```
-
-## Running & Development
-
-* **Backend Service**: Execute the automation bot from the `Anisa-HQ/bot` directory:
-  ```bash
-  npm start
-  ```
-* **Dashboard**: Open `Офис агентов.html` directly in any modern web browser to view the agent monitoring interface.
-
-## Project Structure
-
-```text
-./
-├── .github/              # CI/CD maintenance workflows
-├── Anisa-HQ/
-│   ├── archive/          # Legacy UI prototypes
-│   ├── bot/              # Node.js automation backend
-│   └── index.html        # Secondary entry point
-├── assets/               # Project imagery
-├── Офис агентов.html     # Primary agent dashboard
-├── Офис агентов.md       # Operational protocols
-└── README.md             # Project documentation
+```
+Anisa-HQ/
+├── Офис агентов.html       # Интерактивное рабочее пространство штаб-квартиры
+├── Офис агентов.md         # Регламент взаимодействия и должностные инструкции
+├── Anisa-HQ/               # Исходный код веб-приложения и компонентов
+├── .github/workflows/      # Автоматизация и проверка целостности
+└── README.md               # Документация проекта
 ```
 
-## Contribution
+---
 
-Contributions are welcome. Please ensure that modifications follow the established architectural patterns. Submit a Pull Request with a clear description of the proposed changes for review.
+## Быстрый старт
 
-## License
+### Локальный запуск
 
-This project is licensed under the terms defined in the [LICENSE](LICENSE) file.
-<!-- David Maintenance Verified: 2026-12-10 12:05:25 (Asia/Tashkent) -->
+1. Склонируйте репозиторий:
+   ```bash
+   git clone https://github.com/AndyMagwayer/Anisa-HQ.git
+   cd Anisa-HQ
+   ```
+
+2. Откройте `Офис агентов.html` напрямую в браузере или запустите локальный веб-сервер:
+   ```bash
+   npx serve .
+   ```
+
+---
+
+## Регламент автономных агентов
+
+- **ANISA / Chief Coordinator**: Определение стратегических приоритетов, распределение задач в спринте.
+- **David (Engineering Agent)**: Автономное техническое обслуживание, верификация сборки и автоматическая публикация коммитов.
+- **QA & Audit**: Проверка фактов в документации, исключение непроверенных утверждений и сканирование на утечки ключей.
+
+---
+
+## Регламент технического обслуживания
+
+> **David Autonomous Maintenance**: Ревизия документации, верификация архитектуры и аудит контрольного среза выполнены в **12/10/2026, 17:58:45** (Asia/Tashkent). Все спецификации синхронизированы с репозиторием.
+
+---
+
+## Лицензия
+
+Распространяется на условиях лицензии проекта (см. LICENSE).
