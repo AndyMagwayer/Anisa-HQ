@@ -63,4 +63,4 @@ Anisa-HQ/
 ## Лицензия
 
 Распространяется на условиях лицензии проекта (см. LICENSE).
-<!-- David Maintenance Verified: 2026-12-11 06:38:51 (Asia/Tashkent) -->
+<!-- David Maintenance Verified: 2026-12-11 09:29:03 (Asia/Tashkent) -->
