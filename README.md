@@ -1,5 +1,15 @@
 # Anisa HQ — AI Operations Headquarters
 
+## Какой экран открыть
+
+| Задача | Входная страница |
+| --- | --- |
+| Показать пиксельный офис без настроек рабочего пространства | [Офис агентов.html](%D0%9E%D1%84%D0%B8%D1%81%20%D0%B0%D0%B3%D0%B5%D0%BD%D1%82%D0%BE%D0%B2.html) |
+| Открыть интерактивный офис и проверить настройки персонажей и подсказок | [Anisa-HQ/index.html](Anisa-HQ/index.html) |
+| Посмотреть ранний интерфейс чата | [Архив: chat-prototype.html](Anisa-HQ/archive/chat-prototype.html) |
+
+Это разные экраны. Начните с одного нужного файла, а для инструкции по вложенному интерфейсу откройте [его README](Anisa-HQ/README.md).
+
 ![Anisa HQ](https://img.shields.io/badge/Status-Active-emerald?style=flat-square)
 ![Stack](https://img.shields.io/badge/Stack-HTML5%20%7C%20TypeScript%20%7C%20Tailwind-blue?style=flat-square)
 
