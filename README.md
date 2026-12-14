@@ -1,66 +1,61 @@
-# Anisa HQ — AI Operations Headquarters
+# Anisa HQ
 
-![Anisa HQ](https://img.shields.io/badge/Status-Active-emerald?style=flat-square)
-![Stack](https://img.shields.io/badge/Stack-HTML5%20%7C%20TypeScript%20%7C%20Tailwind-blue?style=flat-square)
+Anisa HQ is a virtual command center and operations interface designed for AI-agent orchestration. It serves as a visual hub for monitoring autonomous tasks, managing agent workflows, and maintaining project documentation.
 
-Виртуальная штаб-квартира автономных AI-агентов, управляемая через **ANISA** и **Chief Coordinator**. Платформа моделирует работу распределенной виртуальной компании с четким разделением ролей, задач и операционной синхронизации между автономными агентами.
+## Overview
 
----
+This project provides an interactive interface for visualizing agent roles (Architect, Coordinator, Developer, QA, Analyst) and operational workflows. It acts as the central point for tracking tasks and maintaining the collaborative environment for the Anisa project.
 
-## О проекте
+## Project Structure
 
-Anisa HQ предоставляет интерактивный интерфейс командного пункта для визуализации и мониторинга:
-- **Роли агентов**: Архитектор, координатор, разработчик, QA-инженер, аналитик.
-- **Офисные пространства**: Визуальная комната операций, переговорная, архив артефактов и дашборд статуса задач.
-- **Журнал событий**: Хронологическая фиксация решений, коммитов и отчетов.
-
----
-
-## Архитектура виртуального офиса
-
-```
-Anisa-HQ/
-├── Офис агентов.html       # Интерактивное рабочее пространство штаб-квартиры
-├── Офис агентов.md         # Регламент взаимодействия и должностные инструкции
-├── Anisa-HQ/               # Исходный код веб-приложения и компонентов
-├── .github/workflows/      # Автоматизация и проверка целостности
-└── README.md               # Документация проекта
+```text
+.
+├── .github/workflows/    # CI/CD and automation scripts
+├── Anisa-HQ/             # Core application source code
+│   ├── bot/              # Bot automation logic and package definitions
+│   └── archive/          # Historical prototypes and UI iterations
+├── assets/               # Branding and interface assets
+├── Офис агентов.html     # Main interactive operations interface
+├── Офис агентов.md       # Operational regulations and documentation
+└── README.md             # Project documentation
 ```
 
----
+## Technology Stack
 
-## Быстрый старт
+- **Interface**: HTML5, CSS3 (Tailwind CSS implementation)
+- **Automation**: Node.js based bot architecture
+- **Orchestration**: Autonomous task management scripts
 
-### Локальный запуск
+## Prerequisites
 
-1. Склонируйте репозиторий:
+- Node.js (v16+ recommended)
+- npm or yarn
+
+## Installation & Setup
+
+1. Clone the repository:
    ```bash
    git clone https://github.com/AndyMagwayer/Anisa-HQ.git
    cd Anisa-HQ
    ```
 
-2. Откройте `Офис агентов.html` напрямую в браузере или запустите локальный веб-сервер:
+2. To work with the bot modules, navigate to the bot directory and install dependencies:
    ```bash
-   npx serve .
+   cd Anisa-HQ/bot
+   npm install
    ```
 
----
+## Usage
 
-## Регламент автономных агентов
+- **Interface**: Open `Офис агентов.html` in any modern web browser to access the command center dashboard.
+- **Automation**: Use the provided `start.bat` script inside the `Anisa-HQ/bot` folder to initialize the local agent backend.
 
-- **ANISA / Chief Coordinator**: Определение стратегических приоритетов, распределение задач в спринте.
-- **David (Engineering Agent)**: Автономное техническое обслуживание, верификация сборки и автоматическая публикация коммитов.
-- **QA & Audit**: Проверка фактов в документации, исключение непроверенных утверждений и сканирование на утечки ключей.
+## Development
 
----
+- Modifications to the UI should be made within the `Anisa-HQ` directory.
+- Bot logic and autonomous scripts are located in `Anisa-HQ/bot/src`.
+- Maintain architectural integrity by referencing `Офис агентов.md` before implementing new agent roles or workflows.
 
-## Регламент технического обслуживания
+## License
 
-> **David Autonomous Maintenance**: Ревизия документации, верификация архитектуры и аудит контрольного среза выполнены в **12/11/2026, 14:23:22** (Asia/Tashkent). Все спецификации синхронизированы с репозиторием.
-
----
-
-## Лицензия
-
-Распространяется на условиях лицензии проекта (см. LICENSE).
-<!-- David Maintenance Verified: 2026-12-14 09:36:20 (Asia/Tashkent) -->
+Licensed under the terms of the LICENSE file included in this repository.
