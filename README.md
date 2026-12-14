@@ -1,35 +1,40 @@
 # Anisa HQ
 
-Anisa HQ is a virtual command center and operations interface designed for AI-agent orchestration. It serves as a visual hub for monitoring autonomous tasks, managing agent workflows, and maintaining project documentation.
+Anisa HQ serves as the virtual command center and operations interface for AI-agent orchestration. It provides a visual hub for monitoring autonomous tasks, managing agent workflows, and maintaining project documentation for the Anisa project.
 
 ## Overview
 
-This project provides an interactive interface for visualizing agent roles (Architect, Coordinator, Developer, QA, Analyst) and operational workflows. It acts as the central point for tracking tasks and maintaining the collaborative environment for the Anisa project.
+This project provides an interactive interface for visualizing agent roles and operational workflows. It acts as the central point for task tracking and collaborative environment management.
 
 ## Project Structure
 
 ```text
 .
-├── .github/workflows/    # CI/CD and automation scripts
+├── .github/workflows/    # CI/CD and automation
 ├── Anisa-HQ/             # Core application source code
-│   ├── bot/              # Bot automation logic and package definitions
-│   └── archive/          # Historical prototypes and UI iterations
-├── assets/               # Branding and interface assets
-├── Офис агентов.html     # Main interactive operations interface
-├── Офис агентов.md       # Operational regulations and documentation
-└── README.md             # Project documentation
+│   ├── bot/              # Node.js bot automation logic
+│   └── archive/          # Historical prototypes
+├── assets/               # Branding and UI assets
+├── Офис агентов.html     # Main operations interface
+└── Офис агентов.md       # Operational regulations
 ```
+
+## Features
+
+- **Visual Operations Hub**: Interactive dashboard for agent task tracking.
+- **Agent Orchestration**: Integrated Node.js bot backend for autonomous task management.
+- **Operational Documentation**: Centralized project guidelines and agent regulations via `Офис агентов.md`.
 
 ## Technology Stack
 
-- **Interface**: HTML5, CSS3 (Tailwind CSS implementation)
-- **Automation**: Node.js based bot architecture
-- **Orchestration**: Autonomous task management scripts
+- **UI**: HTML5, CSS3, JavaScript.
+- **Automation**: Node.js.
+- **Orchestration**: Custom task management scripts located in `Anisa-HQ/bot/src`.
 
 ## Prerequisites
 
 - Node.js (v16+ recommended)
-- npm or yarn
+- npm
 
 ## Installation & Setup
 
@@ -39,22 +44,23 @@ This project provides an interactive interface for visualizing agent roles (Arch
    cd Anisa-HQ
    ```
 
-2. To work with the bot modules, navigate to the bot directory and install dependencies:
+2. Navigate to the bot directory and install dependencies:
    ```bash
    cd Anisa-HQ/bot
    npm install
    ```
 
-## Usage
+## Running & Development
 
-- **Interface**: Open `Офис агентов.html` in any modern web browser to access the command center dashboard.
-- **Automation**: Use the provided `start.bat` script inside the `Anisa-HQ/bot` folder to initialize the local agent backend.
+- **Dashboard**: Open `Офис агентов.html` in any modern web browser.
+- **Bot Initialization**: Run `start.bat` inside the `Anisa-HQ/bot` folder.
+- **Development**: Modifications to the UI should be scoped to the `Anisa-HQ` directory. Backend logic resides in `Anisa-HQ/bot/src`.
 
-## Development
+## Contribution Guidelines
 
-- Modifications to the UI should be made within the `Anisa-HQ` directory.
-- Bot logic and autonomous scripts are located in `Anisa-HQ/bot/src`.
-- Maintain architectural integrity by referencing `Офис агентов.md` before implementing new agent roles or workflows.
+- Adhere to the architectural standards defined in `Офис агентов.md`.
+- Ensure all new agent roles are documented before implementation.
+- Follow conventional commit messages for all pull requests.
 
 ## License
 
