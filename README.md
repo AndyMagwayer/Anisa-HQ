@@ -1,19 +1,19 @@
 # Anisa HQ
 
-Anisa HQ serves as the virtual command center and operations interface for AI-agent orchestration. It provides a visual hub for monitoring autonomous tasks, managing agent workflows, and maintaining project documentation for the Anisa project.
+Anisa HQ is the centralized operations and visualization interface for the Anisa AI-agent ecosystem. This repository contains the project documentation, agent operational guidelines, and the core automation logic for agent task orchestration.
 
 ## Overview
 
-This project provides an interactive interface for visualizing agent roles and operational workflows. It acts as the central point for task tracking and collaborative environment management.
+Anisa HQ serves as the interface for agent management, task tracking, and environmental monitoring. It bridges the gap between high-level operational documentation and low-level agent automation.
 
 ## Project Structure
 
 ```text
 .
-├── .github/workflows/    # CI/CD and automation
-├── Anisa-HQ/             # Core application source code
-│   ├── bot/              # Node.js bot automation logic
-│   └── archive/          # Historical prototypes
+├── .github/workflows/    # Automated maintenance tasks
+├── Anisa-HQ/             # Core application modules
+│   ├── bot/              # Node.js bot orchestration logic
+│   └── archive/          # Legacy UI prototypes
 ├── assets/               # Branding and UI assets
 ├── Офис агентов.html     # Main operations interface
 └── Офис агентов.md       # Operational regulations
@@ -21,20 +21,20 @@ This project provides an interactive interface for visualizing agent roles and o
 
 ## Features
 
-- **Visual Operations Hub**: Interactive dashboard for agent task tracking.
-- **Agent Orchestration**: Integrated Node.js bot backend for autonomous task management.
+- **Agent Command Interface**: Visual dashboard (`Офис агентов.html`) for monitoring agent status.
 - **Operational Documentation**: Centralized project guidelines and agent regulations via `Офис агентов.md`.
+- **Automation Backend**: Node.js based bot implementation for task execution and coordination.
 
 ## Technology Stack
 
-- **UI**: HTML5, CSS3, JavaScript.
-- **Automation**: Node.js.
-- **Orchestration**: Custom task management scripts located in `Anisa-HQ/bot/src`.
+- **Frontend**: HTML5, CSS3, JavaScript.
+- **Backend**: Node.js (via `Anisa-HQ/bot`).
+- **Automation**: Custom task scripts residing in `Anisa-HQ/bot/src`.
 
 ## Prerequisites
 
-- Node.js (v16+ recommended)
-- npm
+- Node.js (v16.x or higher)
+- npm (Node Package Manager)
 
 ## Installation & Setup
 
@@ -44,7 +44,7 @@ This project provides an interactive interface for visualizing agent roles and o
    cd Anisa-HQ
    ```
 
-2. Navigate to the bot directory and install dependencies:
+2. Navigate to the bot directory and install required dependencies:
    ```bash
    cd Anisa-HQ/bot
    npm install
@@ -52,15 +52,15 @@ This project provides an interactive interface for visualizing agent roles and o
 
 ## Running & Development
 
-- **Dashboard**: Open `Офис агентов.html` in any modern web browser.
-- **Bot Initialization**: Run `start.bat` inside the `Anisa-HQ/bot` folder.
-- **Development**: Modifications to the UI should be scoped to the `Anisa-HQ` directory. Backend logic resides in `Anisa-HQ/bot/src`.
+- **Web Interface**: Open `Офис агентов.html` in a modern web browser.
+- **Bot Execution**: Use the provided `start.bat` script located in `Anisa-HQ/bot/` to initiate the automation service.
+- **Deployment**: Use `push.bat` at the repository root to streamline git operations.
 
 ## Contribution Guidelines
 
-- Adhere to the architectural standards defined in `Офис агентов.md`.
-- Ensure all new agent roles are documented before implementation.
-- Follow conventional commit messages for all pull requests.
+- All modifications to operational rules must be documented in `Офис агентов.md`.
+- UI improvements should remain scoped to the `Anisa-HQ/` directory.
+- Adhere to the existing Node.js code style within the `bot/` module.
 
 ## License
 
