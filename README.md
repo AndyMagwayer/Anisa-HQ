@@ -1,35 +1,36 @@
 # Anisa HQ
 
-Anisa HQ is the centralized operations and visualization interface for the Anisa AI-agent ecosystem. This repository contains the operational documentation, agent guidelines, and the Node.js automation logic for task orchestration.
+Anisa HQ serves as the central orchestration hub and visualization interface for the Anisa AI-agent ecosystem. This repository manages the operational framework, agent guidelines, and the Node.js automation logic required for task execution.
 
 ## Project Overview
 
-Anisa HQ provides a dashboard for agent management and environmental monitoring. It links operational regulations with a Node.js-based bot infrastructure to facilitate task execution within the ecosystem.
+Anisa HQ provides a structured environment for agent management. It consolidates operational regulations (`Офис агентов.md`) with a frontend visualization layer and a Node.js-based backend to facilitate task coordination within the ecosystem.
+
+## Features
+
+- **Operations Interface**: A visual dashboard for agent management provided by `Офис агентов.html`.
+- **Operational Guidelines**: Centralized documentation for agent behavior and project rules located in `Офис агентов.md`.
+- **Orchestration Backend**: A Node.js module within `Anisa-HQ/bot/` for task automation.
+- **Historical Prototypes**: Legacy UI iterations available in `Anisa-HQ/archive/`.
 
 ## Project Structure
 
 ```text
 .
-├── .github/workflows/    # CI/CD maintenance scripts
-├── Anisa-HQ/             # Core modules
+├── .github/workflows/    # CI/CD maintenance
+├── Anisa-HQ/
 │   ├── bot/              # Node.js orchestration logic
-│   └── archive/          # Legacy UI prototypes
-├── assets/               # Branding and UI assets
-├── Офис агентов.html     # Main operations interface
-└── Офис агентов.md       # Operational regulations
+│   └── archive/          # Legacy UI files
+├── assets/               # Branding assets
+├── Офис агентов.html     # Main operations dashboard
+└── Офис агентов.md       # Agent operational regulations
 ```
-
-## Features
-
-- **Agent Command Interface**: Visual operations dashboard via `Офис агентов.html`.
-- **Operational Documentation**: Managed project guidelines and agent regulations via `Офис агентов.md`.
-- **Automation Backend**: Node.js implementation for agent task execution and coordination.
 
 ## Technology Stack
 
-- **Frontend**: HTML5, CSS3, JavaScript.
-- **Backend**: Node.js.
-- **Utilities**: Batch scripts for operational automation (`start.bat`, `push.bat`).
+- **Frontend**: HTML5, CSS3, JavaScript
+- **Backend**: Node.js
+- **Automation**: Windows Batch scripts (`.bat`)
 
 ## Prerequisites
 
@@ -43,7 +44,7 @@ Anisa HQ provides a dashboard for agent management and environmental monitoring.
    git clone https://github.com/AndyMagwayer/Anisa-HQ.git
    ```
 
-2. Install dependencies for the bot module:
+2. Install the backend dependencies:
    ```bash
    cd Anisa-HQ/bot
    npm install
@@ -51,15 +52,15 @@ Anisa HQ provides a dashboard for agent management and environmental monitoring.
 
 ## Running & Development
 
-- **Web Interface**: Open `Офис агентов.html` in any standard web browser.
-- **Bot Execution**: Run `start.bat` located in `Anisa-HQ/bot/` to initiate the service.
-- **Maintenance**: Use `push.bat` at the repository root to perform git synchronization.
+- **Visual Interface**: Open `Офис агентов.html` in your web browser to access the dashboard.
+- **Bot Execution**: Execute `Anisa-HQ/bot/start.bat` to initialize the automation service.
+- **Git Synchronization**: Use `Anisa-HQ/push.bat` at the root directory to commit and push changes.
 
 ## Contribution Guidelines
 
-- Updates to operational rules must be documented in `Офис агентов.md`.
-- UI/UX changes should be localized within the `Anisa-HQ/` directory.
-- Ensure all bot-related modifications maintain the existing directory structure.
+- Maintain current file naming conventions for all UI/UX updates.
+- Any modifications to agent protocols must be updated in `Офис агентов.md`.
+- Ensure `Anisa-HQ/bot/` dependencies remain stable; avoid introducing unnecessary packages.
 
 ## License
 
