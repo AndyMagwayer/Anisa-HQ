@@ -1,17 +1,17 @@
 # Anisa HQ
 
-Anisa HQ is the orchestration hub for the Anisa AI-agent ecosystem, providing centralized management for agent protocols, operational visualization, and task automation.
+Anisa HQ serves as the primary coordination hub for the Anisa AI-agent ecosystem. This repository centralizes operational protocols, agent dashboard visualizations, and backend orchestration logic.
 
 ## Project Overview
 
-This repository acts as the primary workspace for Anisa-related operations. It contains the visual operations dashboard, core operational documentation, and the Node.js orchestration backend.
+This repository provides the infrastructure for managing Anisa-related operations. It bridges high-level documentation with active Node.js orchestration and browser-based visualization tools.
 
 ## Features
 
-- **Agent Dashboard**: A web-based interface (`Офис агентов.html`) for monitoring and visualizing agent office flow.
-- **Operational Protocols**: Centralized documentation (`Офис агентов.md`) defining agent standards and behavior.
-- **Automation Backend**: A modular Node.js bot (`Anisa-HQ/bot/`) for executing orchestration logic.
-- **Workflow Utilities**: Batch-based helpers for local development and repository synchronization.
+- **Agent Operations Dashboard**: A visual interface (`Офис агентов.html`) for monitoring agent office flows and system status.
+- **Operational Protocols**: Centralized documentation (`Офис агентов.md`) outlining behavioral standards and system logic.
+- **Orchestration Backend**: A dedicated Node.js service located in `Anisa-HQ/bot/` for task execution and agent management.
+- **Workflow Automation**: Integrated batch scripts for repository synchronization and process management.
 
 ## Technology Stack
 
@@ -41,28 +41,28 @@ This repository acts as the primary workspace for Anisa-related operations. It c
 ## Running & Development
 
 - **Dashboard**: Open `Офис агентов.html` in your web browser.
-- **Backend**: Execute `Anisa-HQ/bot/start.bat` to launch the Node.js orchestration service.
+- **Backend**: Execute `Anisa-HQ/bot/start.bat` to launch the orchestration service.
 - **Synchronization**: Run `Anisa-HQ/push.bat` to execute automated Git synchronization.
 
 ## Project Structure
 
 ```text
 . 
-├── .github/              # CI/CD and automation workflows
+├── .github/              # GitHub Actions and automation
 ├── Anisa-HQ/
-│   ├── archive/          # UI prototypes and legacy versions
-│   ├── bot/              # Node.js orchestration logic
-│   └── push.bat          # Repository sync utility
-├── assets/               # Visual assets
+│   ├── archive/          # Legacy UI prototypes and iterations
+│   ├── bot/              # Node.js orchestration source code
+│   └── push.bat          # Git synchronization script
+├── assets/               # Branding and visual assets
 ├── Офис агентов.html     # Main operations dashboard
-└── Офис агентов.md       # Operational protocols
+└── Офис агентов.md       # Operational protocols and standards
 ```
 
 ## Contribution Guidelines
 
-- Keep documentation (`Офис агентов.md`) synchronized with backend logic.
-- Ensure all new dependencies added to `Anisa-HQ/bot/package.json` are vetted.
-- Preserve the existing folder hierarchy when adding new modules.
+- Ensure `Офис агентов.md` remains the single source of truth for agent behavior.
+- Validate all new dependencies in `Anisa-HQ/bot/package.json` before submission.
+- Maintain the existing directory hierarchy when introducing new modules.
 
 ## License
 
