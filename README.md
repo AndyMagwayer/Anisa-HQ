@@ -1,17 +1,17 @@
 # Anisa HQ
 
-Anisa HQ serves as the primary coordination hub for the Anisa AI-agent ecosystem. This repository centralizes operational protocols, agent dashboard visualizations, and backend orchestration logic.
+Anisa HQ serves as the primary coordination hub for the Anisa AI-agent ecosystem, centralizing operational protocols, visualization tools, and backend orchestration logic.
 
 ## Project Overview
 
-This repository provides the infrastructure for managing Anisa-related operations. It bridges high-level documentation with active Node.js orchestration and browser-based visualization tools.
+This repository provides the infrastructure for managing Anisa-related operations. It bridges operational documentation with active Node.js orchestration and browser-based visualization tools.
 
 ## Features
 
-- **Agent Operations Dashboard**: A visual interface (`Офис агентов.html`) for monitoring agent office flows and system status.
+- **Agent Operations Dashboard**: A visual interface (`Офис агентов.html`) providing an overview of agent office flows and system status.
 - **Operational Protocols**: Centralized documentation (`Офис агентов.md`) outlining behavioral standards and system logic.
 - **Orchestration Backend**: A dedicated Node.js service located in `Anisa-HQ/bot/` for task execution and agent management.
-- **Workflow Automation**: Integrated batch scripts for repository synchronization and process management.
+- **Automation Scripts**: Repository-level batch scripts for Git synchronization and local service management.
 
 ## Technology Stack
 
@@ -50,7 +50,7 @@ This repository provides the infrastructure for managing Anisa-related operation
 . 
 ├── .github/              # GitHub Actions and automation
 ├── Anisa-HQ/
-│   ├── archive/          # Legacy UI prototypes and iterations
+│   ├── archive/          # Legacy UI prototypes
 │   ├── bot/              # Node.js orchestration source code
 │   └── push.bat          # Git synchronization script
 ├── assets/               # Branding and visual assets
@@ -60,7 +60,7 @@ This repository provides the infrastructure for managing Anisa-related operation
 
 ## Contribution Guidelines
 
-- Ensure `Офис агентов.md` remains the single source of truth for agent behavior.
+- Keep `Офис агентов.md` updated as the primary source of truth for agent behavior.
 - Validate all new dependencies in `Anisa-HQ/bot/package.json` before submission.
 - Maintain the existing directory hierarchy when introducing new modules.
 
