@@ -11,7 +11,7 @@ This repository provides a unified environment containing documentation for agen
 - **Agent Dashboard**: A web-based interface for visualizing agent operations and office flow.
 - **Operational Protocols**: Comprehensive documentation defining agent behavior and project standards.
 - **Automation Backend**: A Node.js service located in `Anisa-HQ/bot/` for executing orchestrated tasks.
-- **Operational Scripts**: Includes helper scripts for Git synchronization (`push.bat`) and bot service initiation (`start.bat`).
+- **Utility Scripts**: Includes helper scripts for Git synchronization (`push.bat`) and bot service initiation (`start.bat`).
 
 ## Technology Stack
 
@@ -47,7 +47,7 @@ This repository provides a unified environment containing documentation for agen
 ## Project Structure
 
 ```text
-.
+. 
 ├── .github/              # CI/CD and automation workflows
 ├── Anisa-HQ/
 │   ├── archive/          # Legacy UI prototypes
