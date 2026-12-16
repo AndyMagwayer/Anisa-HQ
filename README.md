@@ -1,28 +1,28 @@
 # Anisa HQ
 
-Anisa HQ is the centralized operations hub for managing autonomous AI agent workflows. This repository hosts the core infrastructure, including visual dashboards and a Node.js-based automation backend.
+Anisa HQ serves as the centralized operations hub for managing autonomous AI agent workflows. This repository hosts the core infrastructure for agent task execution and visual environment monitoring.
 
 ## Project Overview
 
-This repository integrates operational agent protocols, web-based situational awareness interfaces, and a Node.js environment designed for agent task execution.
+Anisa HQ integrates operational protocols, web-based dashboards for situational awareness, and a Node.js-based automation backend. The project is designed to facilitate the coordination of autonomous agents through modular scripts and interactive interfaces.
 
 ## Features
 
-- **Operational Protocols**: Centralized documentation managed via `Офис агентов.md`.
-- **Agent Dashboards**: Interactive HTML-based interfaces (`index.html`, `Офис агентов.html`) for environment monitoring.
-- **Automation Backend**: A modular Node.js engine located in `Anisa-HQ/bot` for operational tasks.
+- **Operational Protocols**: Centralized documentation and guidelines managed via `Офис агентов.md`.
+- **Agent Dashboards**: Interactive HTML interfaces (`index.html`, `Офис агентов.html`) providing situational awareness of agent environments.
+- **Automation Backend**: A modular Node.js engine located in `Anisa-HQ/bot` for executing operational tasks.
 - **Historical Archive**: Versioned prototypes and previous interface iterations maintained in `Anisa-HQ/archive/`.
 
 ## Technology Stack
 
 - **Frontend**: HTML5, JavaScript.
 - **Backend**: Node.js.
-- **Utilities**: Windows Batch scripts for local environment automation.
+- **Utilities**: Windows Batch scripts for local process automation.
 
 ## Prerequisites
 
 - **Node.js**: v18.x or higher.
-- **npm**: Included with Node.js.
+- **npm**: Distributed with Node.js.
 - **Git**: Required for version control.
 
 ## Installation and Setup
@@ -30,10 +30,9 @@ This repository integrates operational agent protocols, web-based situational aw
 1. Clone the repository:
    ```bash
    git clone https://github.com/AndyMagwayer/Anisa-HQ.git
-   cd Anisa-HQ
    ```
 
-2. Navigate to the bot directory and install dependencies:
+2. Navigate to the bot directory and install necessary dependencies:
    ```bash
    cd Anisa-HQ/bot
    npm install
@@ -42,19 +41,26 @@ This repository integrates operational agent protocols, web-based situational aw
 ## Running the Project
 
 ### Web Interface
-Open any `.html` file located in the root or `Anisa-HQ/` directory directly in your browser, or use a local static server:
+The project dashboards can be viewed by opening the following files directly in a web browser:
+- `index.html`
+- `Офис агентов.html`
+
+Alternatively, use a static server:
 ```bash
 npx serve .
 ```
 
 ### Bot Execution
-To execute the agentic backend:
+To run the agentic backend:
+
+**Windows:**
 ```bash
-# Windows Environment
 cd Anisa-HQ/bot
 start.bat
+```
 
-# CLI / Cross-platform
+**Cross-Platform:**
+```bash
 cd Anisa-HQ/bot
 npm start
 ```
@@ -63,12 +69,12 @@ npm start
 
 ```text
 .
-├── Anisa-HQ/            # Core application and bot components
-│   ├── archive/         # Experimental UI prototypes
-│   ├── bot/             # Node.js bot logic
-│   └── index.html       # Primary dashboard entry
-├── assets/              # Project static assets
-├── Офис агентов.html    # Interactive agent environment
+├── Anisa-HQ/
+│   ├── archive/         # Legacy prototypes
+│   ├── bot/             # Node.js backend logic
+│   └── index.html       # Primary dashboard
+├── assets/              # Static assets
+├── Офис агентов.html    # Operational environment UI
 ├── Офис агентов.md      # Operational guidelines
 └── README.md            # Project documentation
 ```
@@ -76,8 +82,8 @@ npm start
 ## Contribution Guidelines
 
 - **Commits**: Follow [Conventional Commits](https://www.conventionalcommits.org/).
-- **Dependencies**: Ensure any additions to `Anisa-HQ/bot/package.json` are validated for security and compatibility.
-- **Documentation**: Updates to agent behaviors must be reflected in `Офис агентов.md`.
+- **Code Quality**: Ensure any additions to `Anisa-HQ/bot/package.json` are validated for security and performance.
+- **Documentation**: All updates to agent operational protocols must be documented in `Офис агентов.md`.
 
 ## License
 
