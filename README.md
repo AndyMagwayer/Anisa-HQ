@@ -4,61 +4,58 @@ Anisa HQ is a centralized operations hub for managing autonomous AI agents. The 
 
 ## Project Overview
 
-This repository serves as the core infrastructure for the Anisa project. It contains:
-- **Web Interfaces**: Interactive dashboards for monitoring and operations.
-- **Bot Module**: A Node.js-based core located in `Anisa-HQ/bot` for operational automation.
-- **Documentation**: Standardized operational protocols and agent guidelines.
+This repository serves as the core infrastructure for the Anisa project, housing the operational bot, web-based control interfaces, and agent documentation.
 
 ## Features
 
-- **Interactive Command Center**: Browser-based dashboards (`Anisa-HQ/index.html`, `Офис агентов.html`) for real-time overview.
-- **Agent Operational Protocols**: Defined in `Офис агентов.md` to establish consistent agent behaviors.
-- **Modular Bot Architecture**: A Node.js environment configured for automation via `Anisa-HQ/bot`.
-- **Version Control Archive**: Historical iterations of the interface available in `Anisa-HQ/archive/`.
+- **Web Dashboards**: Interactive interfaces (`Anisa-HQ/index.html`, `Офис агентов.html`) for monitoring agent status.
+- **Agent Operational Protocols**: Centralized guidelines defined in `Офис агентов.md`.
+- **Bot Module**: A dedicated Node.js environment (`Anisa-HQ/bot`) for handling automation tasks.
+- **Historical Archive**: Reference implementations and prototypes available in `Anisa-HQ/archive/`.
 
 ## Technology Stack
 
-- **Frontend**: HTML5, JavaScript, TailwindCSS
-- **Backend**: Node.js
-- **Deployment**: Windows Batch scripts for environment management
+- **Frontend**: HTML5, CSS/TailwindCSS (where utilized), JavaScript.
+- **Backend**: Node.js.
+- **Utility**: Windows Batch scripts for localized environment management.
 
 ## Prerequisites
 
-- **Node.js**: v18.x or higher
-- **npm**: Included with Node.js
-- **Git**: For version control management
+- **Node.js**: v18.x or higher.
+- **npm**: Distributed with Node.js.
+- **Git**: Required for repository management.
 
 ## Installation and Setup
 
-### 1. Clone the repository
-```bash
-git clone https://github.com/AndyMagwayer/Anisa-HQ.git
-cd Anisa-HQ
-```
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/AndyMagwayer/Anisa-HQ.git
+   cd Anisa-HQ
+   ```
 
-### 2. Bot Configuration
-Navigate to the bot directory and install dependencies:
-```bash
-cd Anisa-HQ/bot
-npm install
-```
+2. Navigate to the bot directory and install dependencies:
+   ```bash
+   cd Anisa-HQ/bot
+   npm install
+   ```
 
 ## Running the Project
 
 ### Web Interface
-Open the desired HTML files directly in your browser or serve via a local static server:
+Open the desired HTML files directly in your browser or serve via a static file server:
 ```bash
 npx serve .
 ```
 
 ### Bot Execution
-To start the agentic bot:
+To start the agentic bot via the provided script or CLI:
 ```bash
-# On Windows
+# Windows
 cd Anisa-HQ/bot
 start.bat
 
-# Or via CLI
+# CLI
+cd Anisa-HQ/bot
 npm start
 ```
 
@@ -68,20 +65,20 @@ npm start
 .
 ├── Anisa-HQ/            # Core application and bot components
 │   ├── archive/         # Experimental UI prototypes
-│   ├── bot/             # Node.js bot logic and config
+│   ├── bot/             # Node.js bot logic
 │   └── index.html       # Primary dashboard entry point
 ├── assets/              # Project static assets
 ├── Офис агентов.html    # Interactive agent environment
 ├── Офис агентов.md      # Operational guidelines
-└── README.md            # This documentation
+└── README.md            # Project documentation
 ```
 
 ## Contribution Guidelines
 
-- Maintainers: Please ensure all commits follow conventional commit messages.
-- Bot changes: Always verify dependencies in `Anisa-HQ/bot/package.json` before upgrading.
-- Documentation: Update `Офис агентов.md` whenever operational protocols change.
+- **Commits**: Follow conventional commit message standards.
+- **Dependencies**: Verify any changes to `Anisa-HQ/bot/package.json` against current project requirements.
+- **Documentation**: Update `Офис агентов.md` whenever operational protocols or agent behaviors are modified.
 
 ## License
 
-Distributed under the LICENSE file provided in the root directory.
+Distributed under the LICENSE file in the root directory.
