@@ -1,17 +1,17 @@
 # Anisa HQ
 
-Anisa HQ is a centralized operations hub for managing autonomous AI agents. The platform provides a visual interface for monitoring agent activities and managing project workflows through a modular Node.js bot and web-based dashboarding.
+Anisa HQ is the centralized operations hub for managing autonomous AI agent workflows. This repository hosts the core infrastructure, including visual dashboards and a Node.js-based automation backend.
 
 ## Project Overview
 
-This repository serves as the core infrastructure for the Anisa project. It integrates operational agent guidelines, visual web-based interfaces, and a Node.js-based backend for automation.
+This repository integrates operational agent protocols, web-based situational awareness interfaces, and a Node.js environment designed for agent task execution.
 
 ## Features
 
-- **Agent Operational Protocols**: Centralized documentation and guidelines managed via `Офис агентов.md`.
-- **Visual Dashboards**: Web-based interfaces (`index.html`, `Офис агентов.html`) providing situational awareness of agent environments.
-- **Automation Backend**: A dedicated Node.js environment located in `Anisa-HQ/bot` for executing core agent tasks.
-- **Historical Archive**: Versioned prototypes and previous interface iterations preserved in `Anisa-HQ/archive/`.
+- **Operational Protocols**: Centralized documentation managed via `Офис агентов.md`.
+- **Agent Dashboards**: Interactive HTML-based interfaces (`index.html`, `Офис агентов.html`) for environment monitoring.
+- **Automation Backend**: A modular Node.js engine located in `Anisa-HQ/bot` for operational tasks.
+- **Historical Archive**: Versioned prototypes and previous interface iterations maintained in `Anisa-HQ/archive/`.
 
 ## Technology Stack
 
@@ -42,20 +42,19 @@ This repository serves as the core infrastructure for the Anisa project. It inte
 ## Running the Project
 
 ### Web Interface
-Open any `.html` file located in the root or `Anisa-HQ/` directory directly in your browser, or serve the project locally:
+Open any `.html` file located in the root or `Anisa-HQ/` directory directly in your browser, or use a local static server:
 ```bash
-# Using npx to serve static files
 npx serve .
 ```
 
 ### Bot Execution
-To start the agentic backend:
+To execute the agentic backend:
 ```bash
 # Windows Environment
 cd Anisa-HQ/bot
 start.bat
 
-# Cross-platform / CLI
+# CLI / Cross-platform
 cd Anisa-HQ/bot
 npm start
 ```
