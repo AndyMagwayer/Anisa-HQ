@@ -1,97 +1,87 @@
-# Anisa HQ — AI Operations Headquarters
+# Anisa HQ
 
-![Anisa HQ](https://img.shields.io/badge/Status-Active-emerald?style=flat-square)
-![Stack](https://img.shields.io/badge/Stack-HTML5%20%7C%20JavaScript%20%7C%20TailwindCSS%20%7C%20Node.js-blue?style=flat-square)
+Anisa HQ is a centralized operations hub for managing autonomous AI agents. The platform provides a visual interface for monitoring agent activities and managing project workflows through a modular Node.js bot and web-based dashboarding.
 
-Виртуальная штаб-квартира автономных AI-агентов, управляемая через **ANISA** и **Chief Coordinator**. Платформа моделирует работу распределенной виртуальной компании с четким разделением ролей, задач и операционной синхронизации.
+## Project Overview
 
----
+This repository serves as the core infrastructure for the Anisa project. It contains:
+- **Web Interfaces**: Interactive dashboards for monitoring and operations.
+- **Bot Module**: A Node.js-based core located in `Anisa-HQ/bot` for operational automation.
+- **Documentation**: Standardized operational protocols and agent guidelines.
 
-## О проекте
+## Features
 
-Anisa HQ предоставляет интерактивный интерфейс командного пункта и визуализацию офисных пространств для мониторинга деятельности автономных агентов и управления проектами. Репозиторий включает в себя веб-интерфейсы, архив прототипов, а также Node.js компоненты бота в поддиректории `Anisa-HQ/bot`.
+- **Interactive Command Center**: Browser-based dashboards (`Anisa-HQ/index.html`, `Офис агентов.html`) for real-time overview.
+- **Agent Operational Protocols**: Defined in `Офис агентов.md` to establish consistent agent behaviors.
+- **Modular Bot Architecture**: A Node.js environment configured for automation via `Anisa-HQ/bot`.
+- **Version Control Archive**: Historical iterations of the interface available in `Anisa-HQ/archive/`.
 
----
+## Technology Stack
 
-## Ключевые возможности
+- **Frontend**: HTML5, JavaScript, TailwindCSS
+- **Backend**: Node.js
+- **Deployment**: Windows Batch scripts for environment management
 
-- **Интерактивный офис**: Визуализация рабочего пространства агентов через HTML/JS интерфейсы (`Офис агентов.html` и корневой `Anisa-HQ/index.html`).
-- **Архив прототипов**: Набор исторических и экспериментальных интерфейсов (`chat-prototype.html`, `office-v3-rooms-and-flow.html`, `office-v5-topdown.html`, `office-v6-skins.html`) в директории `Anisa-HQ/archive/`.
-- **Бот-компоненты**: Автоматизирующие модули на базе Node.js в `Anisa-HQ/bot/src/index.js`.
-- **Регламенты и инструкции**: Полная документация по ролям, правилам и регламентам взаимодействия (`Офис агентов.md`).
+## Prerequisites
 
----
+- **Node.js**: v18.x or higher
+- **npm**: Included with Node.js
+- **Git**: For version control management
 
-## Технологический стек
+## Installation and Setup
 
-- **Frontend**: HTML5, CSS (Tailwind CSS), JavaScript
-- **Backend / Bot**: Node.js
-- **Управление и скрипты**: Batch-скрипты для быстрого старта и деплоя (`push.bat`, `start.bat`)
-
----
-
-## Структура проекта
-
-```text
-Anisa-HQ/
-├── .github/
-│   └── workflows/          # CI/CD и задачи автоматизации
-├── Anisa-HQ/
-│   ├── archive/            # Исторические прототипы и интерфейсы
-│   ├── bot/                # Модули бота (Node.js, CLAUDE.md, package.json)
-│   ├── index.html          # Главная точка входа веб-приложения
-│   └── push.bat            # Скрипт деплоя
-├── assets/
-│   └── anisa-hq.png        # Графические ресурсы проекта
-├── Офис агентов.html       # Интерактивное рабочее пространство
-├── Офис агентов.md         # Регламент и инструкции агентов
-├── LICENSE                 # Лицензия проекта
-└── README.md               # Основная документация
-```
-
----
-
-## Системные требования
-
-- **Node.js** (версия 18.x или выше) — для работы компонентов бота в `Anisa-HQ/bot`.
-- Современный веб-браузер (Google Chrome, Firefox, Edge, Safari) для отображения интерфейсов.
-
----
-
-## Установка и запуск
-
-### 1. Клонирование репозитория
-
+### 1. Clone the repository
 ```bash
 git clone https://github.com/AndyMagwayer/Anisa-HQ.git
 cd Anisa-HQ
 ```
 
-### 2. Запуск веб-интерфейсов
-
-Откройте файл `Офис агентов.html` или `Anisa-HQ/index.html` напрямую в вашем браузере либо запустите локальный статический сервер:
-
-```bash
-npx serve .
-```
-
-### 3. Запуск бота
-
-Перейдите в директорию бота и установите зависимости:
-
+### 2. Bot Configuration
+Navigate to the bot directory and install dependencies:
 ```bash
 cd Anisa-HQ/bot
 npm install
 ```
 
-Запустите бота с помощью скрипта `start.bat` (на Windows) или через Node.js:
+## Running the Project
 
+### Web Interface
+Open the desired HTML files directly in your browser or serve via a local static server:
 ```bash
+npx serve .
+```
+
+### Bot Execution
+To start the agentic bot:
+```bash
+# On Windows
+cd Anisa-HQ/bot
+start.bat
+
+# Or via CLI
 npm start
 ```
 
----
+## Project Structure
 
-## Лицензия
+```text
+.
+├── Anisa-HQ/            # Core application and bot components
+│   ├── archive/         # Experimental UI prototypes
+│   ├── bot/             # Node.js bot logic and config
+│   └── index.html       # Primary dashboard entry point
+├── assets/              # Project static assets
+├── Офис агентов.html    # Interactive agent environment
+├── Офис агентов.md      # Operational guidelines
+└── README.md            # This documentation
+```
 
-Проект распространяется на условиях лицензии [LICENSE](LICENSE).
+## Contribution Guidelines
+
+- Maintainers: Please ensure all commits follow conventional commit messages.
+- Bot changes: Always verify dependencies in `Anisa-HQ/bot/package.json` before upgrading.
+- Documentation: Update `Офис агентов.md` whenever operational protocols change.
+
+## License
+
+Distributed under the LICENSE file provided in the root directory.
