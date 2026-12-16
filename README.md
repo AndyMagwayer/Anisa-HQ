@@ -1,15 +1,15 @@
 # Anisa HQ
 
-Anisa HQ is the centralized operations hub for managing autonomous AI agent workflows. This repository provides the core infrastructure for agent task execution and visual environment monitoring.
+Anisa HQ is the centralized operations hub for managing autonomous AI agent workflows. This repository provides core infrastructure for task execution and visual environment monitoring.
 
 ## Project Overview
 
-Anisa HQ integrates operational protocols, web-based dashboards, and a Node.js-based automation backend. The project is designed to coordinate autonomous agents through modular scripts and interactive interfaces.
+Anisa HQ integrates operational protocols, web-based dashboards, and a Node.js-based automation backend. The project is designed to coordinate autonomous agents through modular scripts and interactive web interfaces.
 
 ## Features
 
 - **Operational Protocols**: Centralized documentation and guidelines managed via `Офис агентов.md`.
-- **Agent Dashboards**: Interactive HTML interfaces providing situational awareness of agent environments.
+- **Agent Dashboards**: Interactive HTML interfaces (`Anisa-HQ/index.html`, `Офис агентов.html`) providing visualization of agent environments.
 - **Automation Backend**: A modular Node.js engine located in `Anisa-HQ/bot` for executing operational tasks.
 - **Historical Archive**: Versioned prototypes and previous interface iterations maintained in `Anisa-HQ/archive/`.
 
@@ -17,7 +17,7 @@ Anisa HQ integrates operational protocols, web-based dashboards, and a Node.js-b
 
 - **Frontend**: HTML5, JavaScript.
 - **Backend**: Node.js.
-- **Utilities**: Windows Batch scripts for local automation.
+- **Utilities**: Windows Batch scripts (`.bat`) for local automation.
 
 ## Prerequisites
 
@@ -45,7 +45,7 @@ The project dashboards can be viewed by opening these files directly in a web br
 - `Anisa-HQ/index.html`
 - `Офис агентов.html`
 
-Alternatively, serve the directory using a static server:
+Alternatively, serve the root directory using a static server:
 ```bash
 npx serve .
 ```
@@ -87,5 +87,4 @@ npm start
 
 ## License
 
-Distributed under the LICENSE file in the root directory.
-<!-- David Maintenance Verified: 2026-12-16 13:08:55 (Asia/Tashkent) -->
+Distributed under the MIT License. See the `LICENSE` file for details.
