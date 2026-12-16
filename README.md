@@ -4,7 +4,7 @@ Anisa HQ is the centralized operations hub for managing autonomous AI agent work
 
 ## Project Overview
 
-Anisa HQ integrates operational protocols, web-based dashboards for situational awareness, and a Node.js-based automation backend. The project is designed to coordinate autonomous agents through modular scripts and interactive interfaces.
+Anisa HQ integrates operational protocols, web-based dashboards, and a Node.js-based automation backend. The project is designed to coordinate autonomous agents through modular scripts and interactive interfaces.
 
 ## Features
 
@@ -88,4 +88,3 @@ npm start
 ## License
 
 Distributed under the LICENSE file in the root directory.
-<!-- David Maintenance Verified: 2026-12-16 12:22:11 (Asia/Tashkent) -->
